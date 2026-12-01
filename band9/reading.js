@@ -27,7 +27,7 @@ window.PASSAGES = [
       },
       {
         "id": "r3",
-        "question": "The programme necessarily reduced heat exposure for the most vulnerable. — True / False / Not Given",
+        "question": "The programme reduced heat exposure among the most vulnerable residents. — True / False / Not Given",
         "options": [
           "Not Given",
           "True",
@@ -57,6 +57,176 @@ window.PASSAGES = [
           "Both groups prefer identical evaluation criteria"
         ],
         "why": "Acceptance of data and interpretation of data are separate."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "evaluating",
+        "jp": "評価する"
+      },
+      {
+        "word": "tree-planting programme",
+        "jp": "植樹事業"
+      },
+      {
+        "word": "decline",
+        "jp": "低下・減少"
+      },
+      {
+        "word": "mean summer surface temperature",
+        "jp": "夏季の平均地表温度"
+      },
+      {
+        "word": "finding",
+        "jp": "調査結果"
+      },
+      {
+        "word": "disputed",
+        "jp": "異議を唱えられた"
+      },
+      {
+        "word": "interpretation",
+        "jp": "解釈"
+      },
+      {
+        "word": "satellite measurements",
+        "jp": "衛星による測定"
+      },
+      {
+        "word": "captured",
+        "jp": "測定で捉えた"
+      },
+      {
+        "word": "rather than",
+        "jp": "〜ではなく"
+      },
+      {
+        "word": "pedestrians",
+        "jp": "歩行者"
+      },
+      {
+        "word": "moreover",
+        "jp": "さらに"
+      },
+      {
+        "word": "concentrated",
+        "jp": "集中した"
+      },
+      {
+        "word": "districts",
+        "jp": "地区"
+      },
+      {
+        "word": "existing vegetation",
+        "jp": "既存の植生"
+      },
+      {
+        "word": "additional planting",
+        "jp": "追加の植樹"
+      },
+      {
+        "word": "inexpensive",
+        "jp": "費用が安い"
+      },
+      {
+        "word": "stated aggregate target",
+        "jp": "明示された全体の目標"
+      },
+      {
+        "word": "aggregate",
+        "jp": "総計の・全体の"
+      },
+      {
+        "word": "necessarily",
+        "jp": "必ずしも（否定文）"
+      },
+      {
+        "word": "reducing exposure",
+        "jp": "さらされる程度を減らす"
+      },
+      {
+        "word": "vulnerable residents",
+        "jp": "影響を受けやすい住民"
+      },
+      {
+        "word": "subsequent evaluation",
+        "jp": "その後の評価"
+      },
+      {
+        "word": "proposed",
+        "jp": "提案した"
+      },
+      {
+        "word": "weighting",
+        "jp": "重要度に応じて重み付けすること"
+      },
+      {
+        "word": "exposed",
+        "jp": "（熱に）さらされた"
+      },
+      {
+        "word": "susceptibility to heat",
+        "jp": "暑さの影響を受けやすい性質"
+      },
+      {
+        "word": "critics",
+        "jp": "批判的な立場の人々"
+      },
+      {
+        "word": "complicate",
+        "jp": "複雑にする"
+      },
+      {
+        "word": "historical records",
+        "jp": "過去の記録"
+      },
+      {
+        "word": "proponents",
+        "jp": "提唱者・支持者"
+      },
+      {
+        "word": "conceded",
+        "jp": "（不利な点を）認めた"
+      },
+      {
+        "word": "maintained",
+        "jp": "〜だと主張し続けた"
+      },
+      {
+        "word": "continuity of measurement",
+        "jp": "測定方法の継続性"
+      },
+      {
+        "word": "conflated",
+        "jp": "本来異なるものを混同した"
+      },
+      {
+        "word": "continuity of purpose",
+        "jp": "目的の継続性"
+      },
+      {
+        "word": "abandoning",
+        "jp": "放棄すること"
+      },
+      {
+        "word": "altogether",
+        "jp": "完全に"
+      },
+      {
+        "word": "dispute",
+        "jp": "論争・意見の相違"
+      },
+      {
+        "word": "concerned",
+        "jp": "〜に関するものだった"
+      },
+      {
+        "word": "inference",
+        "jp": "証拠から導く推論"
+      },
+      {
+        "word": "drawn",
+        "jp": "（結論などが）導き出された"
       }
     ]
   },
@@ -119,6 +289,140 @@ window.PASSAGES = [
         ],
         "why": "The input is time; service composition changes."
       }
+    ],
+    "glossary": [
+      {
+        "word": "efficiency paradox",
+        "jp": "効率化の逆説"
+      },
+      {
+        "word": "digitised",
+        "jp": "デジタル化した"
+      },
+      {
+        "word": "catalogue",
+        "jp": "蔵書目録"
+      },
+      {
+        "word": "routine enquiries",
+        "jp": "日常的な問い合わせ"
+      },
+      {
+        "word": "audit",
+        "jp": "監査・業務の検証"
+      },
+      {
+        "word": "subsequently",
+        "jp": "その後"
+      },
+      {
+        "word": "revealed",
+        "jp": "明らかにした"
+      },
+      {
+        "word": "devoted to",
+        "jp": "〜に充てられた"
+      },
+      {
+        "word": "whereas",
+        "jp": "一方で"
+      },
+      {
+        "word": "assisting",
+        "jp": "支援する"
+      },
+      {
+        "word": "remained stable",
+        "jp": "変わらず安定していた"
+      },
+      {
+        "word": "initially",
+        "jp": "当初は"
+      },
+      {
+        "word": "regarded",
+        "jp": "〜と見なした"
+      },
+      {
+        "word": "evidence",
+        "jp": "証拠・根拠"
+      },
+      {
+        "word": "generate efficiency gains",
+        "jp": "効率の向上を生み出す"
+      },
+      {
+        "word": "indicated",
+        "jp": "示した"
+      },
+      {
+        "word": "approaching staff",
+        "jp": "職員に相談する"
+      },
+      {
+        "word": "complex enquiries",
+        "jp": "複雑な問い合わせ"
+      },
+      {
+        "word": "resolved",
+        "jp": "解決した"
+      },
+      {
+        "word": "elementary questions",
+        "jp": "初歩的な質問"
+      },
+      {
+        "word": "independently",
+        "jp": "自力で"
+      },
+      {
+        "word": "altered",
+        "jp": "変化させた"
+      },
+      {
+        "word": "composition of demand",
+        "jp": "需要の内訳・構成"
+      },
+      {
+        "word": "volume",
+        "jp": "量・総量"
+      },
+      {
+        "word": "substantiated",
+        "jp": "証拠で裏付けた"
+      },
+      {
+        "word": "claim",
+        "jp": "主張"
+      },
+      {
+        "word": "assistance",
+        "jp": "支援"
+      },
+      {
+        "word": "declined",
+        "jp": "減少した"
+      },
+      {
+        "word": "establish",
+        "jp": "確立する・明確に証明する"
+      },
+      {
+        "word": "revised evaluation",
+        "jp": "見直された評価"
+      },
+      {
+        "word": "distinguish",
+        "jp": "区別する"
+      },
+      {
+        "word": "complexity",
+        "jp": "複雑さ"
+      },
+      {
+        "word": "services delivered",
+        "jp": "提供されたサービス"
+      }
     ]
   },
   {
@@ -179,6 +483,160 @@ window.PASSAGES = [
           "A substitute for historical evidence"
         ],
         "why": "It refers to a binding directive."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "ecological restoration",
+        "jp": "生態系の復元"
+      },
+      {
+        "word": "degraded environments",
+        "jp": "劣化した環境"
+      },
+      {
+        "word": "historical condition",
+        "jp": "過去の状態"
+      },
+      {
+        "word": "selection",
+        "jp": "選択"
+      },
+      {
+        "word": "reference period",
+        "jp": "比較の基準となる時期"
+      },
+      {
+        "word": "seldom",
+        "jp": "めったに〜ない"
+      },
+      {
+        "word": "neutral",
+        "jp": "中立的な"
+      },
+      {
+        "word": "landscape",
+        "jp": "景観・自然環境"
+      },
+      {
+        "word": "regarded as",
+        "jp": "〜と見なされた"
+      },
+      {
+        "word": "pristine",
+        "jp": "人の手が入っていない・原始のままの"
+      },
+      {
+        "word": "reflect",
+        "jp": "反映する"
+      },
+      {
+        "word": "centuries",
+        "jp": "何世紀もの期間"
+      },
+      {
+        "word": "human intervention",
+        "jp": "人間による介入"
+      },
+      {
+        "word": "furthermore",
+        "jp": "さらに"
+      },
+      {
+        "word": "sustained",
+        "jp": "維持した"
+      },
+      {
+        "word": "species assemblages",
+        "jp": "同じ場所に存在する種の集合"
+      },
+      {
+        "word": "prevail",
+        "jp": "広く存在する・続いている"
+      },
+      {
+        "word": "ecologists",
+        "jp": "生態学者"
+      },
+      {
+        "word": "advocate",
+        "jp": "提唱する"
+      },
+      {
+        "word": "ecological functions",
+        "jp": "生態系の働き"
+      },
+      {
+        "word": "reconstructing",
+        "jp": "再構築すること"
+      },
+      {
+        "word": "historical species lists",
+        "jp": "過去の生物種の一覧"
+      },
+      {
+        "word": "contend",
+        "jp": "〜だと主張する"
+      },
+      {
+        "word": "flexibility",
+        "jp": "柔軟性"
+      },
+      {
+        "word": "legitimise",
+        "jp": "正当化する"
+      },
+      {
+        "word": "replacement",
+        "jp": "置き換え"
+      },
+      {
+        "word": "locally distinctive ecosystems",
+        "jp": "地域固有の特徴を持つ生態系"
+      },
+      {
+        "word": "superficially functional substitutes",
+        "jp": "表面的には機能する代替物"
+      },
+      {
+        "word": "superficially",
+        "jp": "表面的に"
+      },
+      {
+        "word": "relevant",
+        "jp": "関連性がある"
+      },
+      {
+        "word": "authority",
+        "jp": "影響力・決定を左右する力"
+      },
+      {
+        "word": "historical evidence",
+        "jp": "歴史的な証拠"
+      },
+      {
+        "word": "exercise over",
+        "jp": "〜に対して（影響力を）及ぼす"
+      },
+      {
+        "word": "constrained by",
+        "jp": "〜によって制約された"
+      },
+      {
+        "word": "contemporary conditions",
+        "jp": "現在の状況"
+      },
+      {
+        "word": "entirely disregards",
+        "jp": "完全に無視する"
+      },
+      {
+        "word": "no less problematic",
+        "jp": "同じ程度に問題がある"
+      },
+      {
+        "word": "inflexible prescription",
+        "jp": "柔軟性のない絶対的な指示"
       }
     ]
   },
@@ -241,6 +699,152 @@ window.PASSAGES = [
         ],
         "why": "The final sentence defines calibrated trust."
       }
+    ],
+    "glossary": [
+      {
+        "word": "transparency",
+        "jp": "透明性・情報公開性"
+      },
+      {
+        "word": "institutional trust",
+        "jp": "組織・制度に対する信頼"
+      },
+      {
+        "word": "requiring",
+        "jp": "義務付けること"
+      },
+      {
+        "word": "institutions",
+        "jp": "組織・機関"
+      },
+      {
+        "word": "disclose",
+        "jp": "公開する・開示する"
+      },
+      {
+        "word": "frequently justified",
+        "jp": "しばしば正当化される"
+      },
+      {
+        "word": "on the assumption",
+        "jp": "〜という前提のもとで"
+      },
+      {
+        "word": "engenders",
+        "jp": "生み出す"
+      },
+      {
+        "word": "public procurement",
+        "jp": "公共調達（行政による物品・サービスの購入）"
+      },
+      {
+        "word": "challenged",
+        "jp": "疑問を投げかけた"
+      },
+      {
+        "word": "assumption",
+        "jp": "前提・仮定"
+      },
+      {
+        "word": "rejecting",
+        "jp": "否定すること"
+      },
+      {
+        "word": "disclosure",
+        "jp": "情報開示"
+      },
+      {
+        "word": "initially declined",
+        "jp": "当初は低下した"
+      },
+      {
+        "word": "detailed records",
+        "jp": "詳細な記録"
+      },
+      {
+        "word": "previously invisible",
+        "jp": "以前は見えなかった"
+      },
+      {
+        "word": "disagreements",
+        "jp": "意見の相違"
+      },
+      {
+        "word": "evaluators",
+        "jp": "評価担当者"
+      },
+      {
+        "word": "particularly marked",
+        "jp": "特に顕著な"
+      },
+      {
+        "word": "assumed",
+        "jp": "〜だと考えていた"
+      },
+      {
+        "word": "largely uncontested",
+        "jp": "ほとんど異論のない"
+      },
+      {
+        "word": "warned against",
+        "jp": "〜しないよう警告した"
+      },
+      {
+        "word": "interpreting",
+        "jp": "解釈すること"
+      },
+      {
+        "word": "secrecy",
+        "jp": "秘密主義・非公開"
+      },
+      {
+        "word": "reported trust",
+        "jp": "報告・回答された信頼度"
+      },
+      {
+        "word": "accurate beliefs",
+        "jp": "実態に即した認識"
+      },
+      {
+        "word": "deteriorating performance",
+        "jp": "悪化する業績・機能"
+      },
+      {
+        "word": "determine",
+        "jp": "明らかにする"
+      },
+      {
+        "word": "recover",
+        "jp": "回復する"
+      },
+      {
+        "word": "became accustomed to",
+        "jp": "〜に慣れた"
+      },
+      {
+        "word": "disclosures",
+        "jp": "開示された情報"
+      },
+      {
+        "word": "consequently",
+        "jp": "その結果"
+      },
+      {
+        "word": "appropriate benchmark",
+        "jp": "適切な評価基準"
+      },
+      {
+        "word": "extent to which",
+        "jp": "どの程度〜か"
+      },
+      {
+        "word": "commensurate with",
+        "jp": "〜に見合った・釣り合った"
+      },
+      {
+        "word": "institutional reliability",
+        "jp": "組織・制度の信頼性"
+      }
     ]
   },
   {
@@ -301,6 +905,144 @@ window.PASSAGES = [
           "Regional models versus national models"
         ],
         "why": "The last sentence explicitly separates the sources."
+      }
+    ],
+    "glossary": [
+      {
+        "word": "regional authority",
+        "jp": "地方自治体・地域行政機関"
+      },
+      {
+        "word": "adopted",
+        "jp": "採用した"
+      },
+      {
+        "word": "predictive model",
+        "jp": "予測モデル"
+      },
+      {
+        "word": "estimate demand",
+        "jp": "需要を推定する"
+      },
+      {
+        "word": "emergency accommodation",
+        "jp": "緊急の宿泊・居住施設"
+      },
+      {
+        "word": "relative economic stability",
+        "jp": "比較的安定した経済状況"
+      },
+      {
+        "word": "abruptly",
+        "jp": "急激に"
+      },
+      {
+        "word": "predictions",
+        "jp": "予測値"
+      },
+      {
+        "word": "systematically underestimated",
+        "jp": "一貫して過小評価した"
+      },
+      {
+        "word": "technical review",
+        "jp": "技術的な検証"
+      },
+      {
+        "word": "historical relationship",
+        "jp": "過去のデータに見られる関係"
+      },
+      {
+        "word": "rent increases",
+        "jp": "家賃の上昇"
+      },
+      {
+        "word": "applications",
+        "jp": "申請件数"
+      },
+      {
+        "word": "partly",
+        "jp": "部分的には"
+      },
+      {
+        "word": "households",
+        "jp": "世帯"
+      },
+      {
+        "word": "exhausted",
+        "jp": "使い果たした"
+      },
+      {
+        "word": "informal sources of support",
+        "jp": "非公式の支援手段（家族・知人など）"
+      },
+      {
+        "word": "discarding",
+        "jp": "廃棄する・使うのをやめること"
+      },
+      {
+        "word": "prediction intervals",
+        "jp": "予測区間（予測値が入ると見込む範囲）"
+      },
+      {
+        "word": "conditional on",
+        "jp": "〜を条件とする"
+      },
+      {
+        "word": "assumptions",
+        "jp": "仮定・前提"
+      },
+      {
+        "word": "household resilience",
+        "jp": "世帯の困難への対応力"
+      },
+      {
+        "word": "single estimate",
+        "jp": "単一の推定値"
+      },
+      {
+        "word": "derived from",
+        "jp": "〜から導き出された"
+      },
+      {
+        "word": "sophisticated algorithm",
+        "jp": "高度なアルゴリズム"
+      },
+      {
+        "word": "reify",
+        "jp": "抽象的・仮定的なものを実体のように扱う"
+      },
+      {
+        "word": "ought to",
+        "jp": "〜すべきである"
+      },
+      {
+        "word": "open to scrutiny",
+        "jp": "詳細な検証を受けられる状態"
+      },
+      {
+        "word": "revised approach",
+        "jp": "見直された方法"
+      },
+      {
+        "word": "eliminate uncertainty",
+        "jp": "不確実性を取り除く"
+      },
+      {
+        "word": "distinguish",
+        "jp": "区別する"
+      },
+      {
+        "word": "arising from",
+        "jp": "〜から生じる"
+      },
+      {
+        "word": "limited observations",
+        "jp": "限られた観測データ"
+      },
+      {
+        "word": "structural change",
+        "jp": "構造的な変化"
       }
     ]
   }
